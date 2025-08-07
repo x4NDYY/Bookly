@@ -1,0 +1,17 @@
+﻿<Window x:Class="Bookly.UsersCardWindow"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Bookly"
+        mc:Ignorable="d"
+        Title="UsersCardWindow" Height="340" Width="500" HorizontalAlignment="Center" VerticalAlignment="Center">
+    <Grid Background="Gray">
+        <StackPanel Width="500" Height="300">
+            <Image Source="C:\Users\Handy\Desktop\Bookly\Icons\man.png" Width="200" Height="200"/>
+            <TextBlock x:Name="UsernameCard" FontSize="40" HorizontalAlignment="Center"/>
+            <TextBlock x:Name="EmailCard" FontSize="25" HorizontalAlignment="Center"/>
+        </StackPanel>
+    </Grid>
+</Window>

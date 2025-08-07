@@ -1,0 +1,50 @@
+﻿<Window x:Class="Bookly.CollectionWindow"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Bookly"
+        mc:Ignorable="d"
+        Title="Bookly - чтение книг" Height="1080" Width="1920" WindowState="Maximized">
+    <Grid>
+        <Grid.Background>
+            <ImageBrush ImageSource="C:\Users\Handy\Desktop\BooklyMaterial/Wallpaper.jpg" Stretch="UniformToFill"></ImageBrush>
+        </Grid.Background>
+        <Border Width="1920" Height="1065" Background="#99808080"/>
+        <Border Width="150" Height="1020" VerticalAlignment="Top" HorizontalAlignment="Left" Background="Gray" BorderThickness="0 5 5 5" BorderBrush="Black" CornerRadius="0 35 35 0">
+            <StackPanel>
+                <Button Width="120" Height="120" Margin="0 15 0 15" Click="UserCard_Click">
+                    <Image Source="C:\Users\Handy\Desktop\Bookly\Icons\user.png" Width="110" Height="110" HorizontalAlignment="Center" />
+                </Button>
+
+                <Button Width="120" Height="120" Margin="0 15 0 15">
+                    <Image Source="C:\Users\Handy\Desktop\Bookly\Icons\three_books.png" Width="110" Height="110" HorizontalAlignment="Center"/>
+                </Button>
+
+                <Button Width="120" Height="120" Margin="0 15 0 15" Click="ReaderBooks_Click">
+                    <Image Source="C:\Users\Handy\Desktop\Bookly\Icons\open_book.png" Width="110" Height="110" HorizontalAlignment="Center"/>
+                </Button>
+
+                <Button Width="120" Height="120" Margin="0 15 0 15" Click="Collection_Click">
+                    <Image Source="C:\Users\Handy\Desktop\Bookly\Icons\card_index.png" Width="110" Height="110" HorizontalAlignment="Center"/>
+                </Button>
+                <Border Height="260"/>
+                <Button Width="120" Height="120" Margin="0 15 0 15" Click="Main_Click">
+                    <Image Source="C:\Users\Handy\Desktop\Bookly\Icons\door.png" Width="110" Height="110" HorizontalAlignment="Center"/>
+                </Button>
+            </StackPanel>
+        </Border>
+        <Border Width="1770" Height="1065" HorizontalAlignment="Right">
+            <StackPanel>
+                <Grid Width="1700" Height="95" VerticalAlignment="Top" HorizontalAlignment="Center" Margin="0 0 15 0">
+                    <TextBlock x:Name="collectionName" FontSize="40" HorizontalAlignment="Left" Margin="20"/>
+                </Grid>
+                <ScrollViewer VerticalScrollBarVisibility="Auto" Height="900" Margin=" 20 0 20 0">
+                    <WrapPanel x:Name="BooksPanel" Orientation="Horizontal" />
+                </ScrollViewer>
+            </StackPanel>
+        </Border>
+
+    </Grid>
+</Window>

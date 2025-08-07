@@ -1,0 +1,48 @@
+﻿<Window x:Class="Bookly.UsersCollectionWindow"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Bookly"
+        mc:Ignorable="d"
+        Title="UsersCardWindow" Height="360" Width="700" HorizontalAlignment="Center" VerticalAlignment="Center">
+    <Grid Background="Gray">
+        <StackPanel Width="680" Height="320">
+            <Grid>
+                <Image Source="C:\Users\Handy\Desktop\Bookly\Icons\ledger.png" Width="150" Height="150" HorizontalAlignment="Left"/>
+                <TextBox x:Name="CollectionName" 
+                         Background="White" 
+                         HorizontalAlignment="Right" 
+                         Width="500" 
+                         Height="100" 
+                         materialDesign:HintAssist.Hint="What should I name your collection?" 
+                         FontSize="28"
+                         FontFamily="Arial"
+                         Padding="10 0 0 0">
+                </TextBox>
+            </Grid>
+            <Grid Width="350" Margin="90">
+                <Button x:Name="SaveButton" 
+                        Background="GreenYellow" 
+                        Width="159" 
+                        Height="70" 
+                        Content="Save"
+                        FontFamily="Arial"
+                        FontSize="32"
+                        HorizontalAlignment="Left"
+                        Click="SaveButton_Click"/>
+                <Button x:Name="CancelButton" 
+                        Background="OrangeRed" 
+                        Width="159" 
+                        Height="70" 
+                        Content="Cancel"
+                        FontFamily="Arial"
+                        FontSize="32"
+                        HorizontalAlignment="Right"
+                        Click="CancelButton_Click"/>
+            </Grid>
+
+        </StackPanel>
+    </Grid>
+</Window>
